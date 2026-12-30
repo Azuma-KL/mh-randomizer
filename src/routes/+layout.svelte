@@ -1,6 +1,6 @@
 <script lang="ts">
 	import './layout.css';
-	import favicon from '#lib/assets/favicon.svg';
+	import unknowMonster from "#lib/assets/UnknowMonster.png"
 	import type { LayoutProps } from './$types';
 	import { page } from '$app/state';
 
@@ -9,7 +9,7 @@
 
 <svelte:head>
 	<title>MH Randomizer</title>
-	<link rel="icon" href={favicon} />
+	<link rel="icon" href={unknowMonster} />
 </svelte:head>
 
 <div
