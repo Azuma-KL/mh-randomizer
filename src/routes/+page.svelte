@@ -103,13 +103,6 @@
 									</label>
 								{/each}
 							</div>
-							<div class="modal-action items-center">
-								{#if monArray !== null && monArray.length < 5}
-									<span class="text-secondary">Select 5 or more monsters</span>
-								{/if}
-								<button class="btn" type="reset" onclick={resetCustomArr}>Reset</button>
-								<button class="btn" onclick={updateDataset}>Close</button>
-							</div>
 						</form>
 					</div>
 				</dialog>
