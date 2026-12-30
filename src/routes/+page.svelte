@@ -81,6 +81,13 @@
 				<dialog bind:this={modal} class="modal" onclose={updateDataset}>
 					<div class="modal-box w-11/12 max-w-5xl">
 						<form method="dialog">
+							<div class="mb-6 flex items-center justify-end gap-2">
+								{#if monArray !== null && monArray.length < 5}
+									<span class="text-secondary">Select 5 or more monsters</span>
+								{/if}
+								<button class="btn" type="reset" onclick={resetCustomArr}>Reset</button>
+								<button class="btn" onclick={updateDataset}>Close</button>
+							</div>
 							<div class="grid grid-cols-3 grid-rows-26 gap-2 md:grid-cols-13 md:grid-rows-6">
 								{#each mon.allMonsters as monster, i (i)}
 									{const src = $derived(monsterIcon(monster.icon))}
