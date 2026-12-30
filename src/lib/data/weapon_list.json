@@ -1,0 +1,58 @@
+[
+	{
+		"name": "Great Sword",
+		"icon": "weapon_icons/Great_Sword.png"
+	},
+	{
+		"name": "Long Sword",
+		"icon": "weapon_icons/Long_Sword.png"
+	},
+	{
+		"name": "Sword and Shield",
+		"icon": "weapon_icons/Sword_and_Shield.png"
+	},
+	{
+		"name": "Dual Blades",
+		"icon": "weapon_icons/Dual_Blades.png"
+	},
+	{
+		"name": "Lance",
+		"icon": "weapon_icons/Lance.png"
+	},
+	{
+		"name": "Gunlance",
+		"icon": "weapon_icons/Gunlance.png"
+	},
+	{
+		"name": "Hammer",
+		"icon": "weapon_icons/Hammer.png"
+	},
+	{
+		"name": "Hunting Horn",
+		"icon": "weapon_icons/Hunting_Horn.png"
+	},
+	{
+		"name": "Switch Axe",
+		"icon": "weapon_icons/Switch_Axe.png"
+	},
+	{
+		"name": "Charge Blade",
+		"icon": "weapon_icons/Charge_Blade.png"
+	},
+	{
+		"name": "Insect Glaive",
+		"icon": "weapon_icons/Insect_Glaive.png"
+	},
+	{
+		"name": "Light Bowgun",
+		"icon": "weapon_icons/Light_Bowgun.png"
+	},
+	{
+		"name": "Heavy Bowgun",
+		"icon": "weapon_icons/Heavy_Bowgun.png"
+	},
+	{
+		"name": "Bow",
+		"icon": "weapon_icons/Bow.png"
+	}
+]

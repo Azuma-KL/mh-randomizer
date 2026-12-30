@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+@plugin 'daisyui';
+@plugin 'daisyui/theme' {
+	name: 'sunbreak';
+	default: false;
+	prefersdark: true;
+	color-scheme: 'dark';
+	--color-base-100: oklch(20% 0.018 265);
+	--color-base-200: oklch(16% 0.016 265);
+	--color-base-300: oklch(12% 0.014 265);
+	--color-base-content: oklch(92% 0.018 75);
+	--color-primary: oklch(59% 0.205 25);
+	--color-primary-content: oklch(97% 0.012 25);
+	--color-secondary: oklch(69% 0.105 225);
+	--color-secondary-content: oklch(16% 0.035 225);
+	--color-accent: oklch(76% 0.14 79);
+	--color-accent-content: oklch(20% 0.035 75);
+	--color-neutral: oklch(13% 0.018 265);
+	--color-neutral-content: oklch(88% 0.015 80);
+	--color-info: oklch(73% 0.12 225);
+	--color-info-content: oklch(18% 0.035 225);
+	--color-success: oklch(69% 0.13 155);
+	--color-success-content: oklch(17% 0.035 155);
+	--color-warning: oklch(81% 0.15 82);
+	--color-warning-content: oklch(22% 0.04 75);
+	--color-error: oklch(61% 0.22 25);
+	--color-error-content: oklch(97% 0.012 25);
+	--radius-selector: 0.5rem;
+	--radius-field: 0.25rem;
+	--radius-box: 0.5rem;
+	--size-selector: 0.25rem;
+	--size-field: 0.25rem;
+	--border: 1px;
+	--depth: 1;
+	--noise: 0;
+}

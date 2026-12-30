@@ -1,0 +1,548 @@
+[
+	{
+		"name": "Great Izuchi",
+		"icon": "monster_icons/Great_Izuchi.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Great Wroggi",
+		"icon": "monster_icons/Great_Wroggi.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Apex Mizutsune",
+		"icon": "monster_icons/Apex_Mizutsune.webp",
+		"is_risen": false,
+		"is_apex": true,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Pyre Rakna-Kadaki",
+		"icon": "monster_icons/Pyre_Rakna-Kadaki.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Crimson Glow Valstrax",
+		"icon": "monster_icons/Crimson_Glow_Valstrax.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Khezu",
+		"icon": "monster_icons/Khezu.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Risen Teostra",
+		"icon": "monster_icons/Risen_Teostra.webp",
+		"is_risen": true,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Chameleos",
+		"icon": "monster_icons/Chameleos.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Zinogre",
+		"icon": "monster_icons/Zinogre.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Rajang",
+		"icon": "monster_icons/Rajang.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Bazelgeuse",
+		"icon": "monster_icons/Bazelgeuse.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Amatsu",
+		"icon": "monster_icons/Amatsu.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Primordial Malzeno",
+		"icon": "monster_icons/Primordial_Malzeno.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Gore Magala",
+		"icon": "monster_icons/Gore_Magala.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Royal Ludroth",
+		"icon": "monster_icons/Royal_Ludroth.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Jyuratodus",
+		"icon": "monster_icons/Jyuratodus.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Lunagaron",
+		"icon": "monster_icons/Lunagaron.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Bishaten",
+		"icon": "monster_icons/Bishaten.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Flaming Espinas",
+		"icon": "monster_icons/Flaming_Espinas.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Rathian",
+		"icon": "monster_icons/Rathian.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Apex Rathalos",
+		"icon": "monster_icons/Apex_Rathalos.webp",
+		"is_risen": false,
+		"is_apex": true,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Scorned Magnamalo",
+		"icon": "monster_icons/Scorned_Magnamalo.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Mizutsune",
+		"icon": "monster_icons/Mizutsune.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Magma Almudron",
+		"icon": "monster_icons/Magma_Almudron.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Nargacuga",
+		"icon": "monster_icons/Nargacuga.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Somnacanth",
+		"icon": "monster_icons/Somnacanth.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Teostra",
+		"icon": "monster_icons/Teostra.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Arzuros",
+		"icon": "monster_icons/Arzuros.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Anjanath",
+		"icon": "monster_icons/Anjanath.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Daimyo Hermitaur",
+		"icon": "monster_icons/Daimyo_Hermitaur.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Goss Harag",
+		"icon": "monster_icons/Goss_Harag.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Kushala Daora",
+		"icon": "monster_icons/Kushala_Daora.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Tobi-Kadachi",
+		"icon": "monster_icons/Tobi-Kadachi.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Thunder Serpent Narwa",
+		"icon": "monster_icons/Thunder_Serpent_Narwa.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Diablos",
+		"icon": "monster_icons/Diablos.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Gaismagorm",
+		"icon": "monster_icons/Gaismagorm.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Shogun Ceanataur",
+		"icon": "monster_icons/Shogun_Ceanataur.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Seregios",
+		"icon": "monster_icons/Seregios.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Narwa the Allmother",
+		"icon": "monster_icons/Narwa_the_Allmother.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Garangolm",
+		"icon": "monster_icons/Garangolm.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Chaotic Gore Magala",
+		"icon": "monster_icons/Chaotic_Gore_Magala.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Seething Bazelgeuse",
+		"icon": "monster_icons/Seething_Bazelgeuse.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Lagombi",
+		"icon": "monster_icons/Lagombi.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Furious Rajang",
+		"icon": "monster_icons/Furious_Rajang.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Almudron",
+		"icon": "monster_icons/Almudron.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Basarios",
+		"icon": "monster_icons/Basarios.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Rathalos",
+		"icon": "monster_icons/Rathalos.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Kulu-Ya-Ku",
+		"icon": "monster_icons/Kulu-Ya-Ku.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Barioth",
+		"icon": "monster_icons/Barioth.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Apex Rathian",
+		"icon": "monster_icons/Apex_Rathian.webp",
+		"is_risen": false,
+		"is_apex": true,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Aknosom",
+		"icon": "monster_icons/Aknosom.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Risen Crimson Glow Valstrax",
+		"icon": "monster_icons/Risen_Crimson_Glow_Valstrax.webp",
+		"is_risen": true,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Silver Rathalos",
+		"icon": "monster_icons/Silver_Rathalos.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Magnamalo",
+		"icon": "monster_icons/Magnamalo.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Tetranadon",
+		"icon": "monster_icons/Tetranadon.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Rakna-Kadaki",
+		"icon": "monster_icons/Rakna-Kadaki.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Apex Diablos",
+		"icon": "monster_icons/Apex_Diablos.webp",
+		"is_risen": false,
+		"is_apex": true,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Violet Mizutsune",
+		"icon": "monster_icons/Violet_Mizutsune.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Blood Orange Bishaten",
+		"icon": "monster_icons/Blood_Orange_Bishaten.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Velkhana",
+		"icon": "monster_icons/Velkhana.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Risen Kushala Daora",
+		"icon": "monster_icons/Risen_Kushala_Daora.webp",
+		"is_risen": true,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Barroth",
+		"icon": "monster_icons/Barroth.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Risen Chameleos",
+		"icon": "monster_icons/Risen_Chameleos.webp",
+		"is_risen": true,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Wind Serpent Ibushi",
+		"icon": "monster_icons/Wind_Serpent_Ibushi.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Volvidon",
+		"icon": "monster_icons/Volvidon.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Pukei-Pukei",
+		"icon": "monster_icons/Pukei-Pukei.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Shagaru Magala",
+		"icon": "monster_icons/Shagaru_Magala.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Malzeno",
+		"icon": "monster_icons/Malzeno.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Tigrex",
+		"icon": "monster_icons/Tigrex.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Gold Rathian",
+		"icon": "monster_icons/Gold_Rathian.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Apex Zinogre",
+		"icon": "monster_icons/Apex_Zinogre.webp",
+		"is_risen": false,
+		"is_apex": true,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Aurora Somnacanth",
+		"icon": "monster_icons/Aurora_Somnacanth.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Apex Arzuros",
+		"icon": "monster_icons/Apex_Arzuros.webp",
+		"is_risen": false,
+		"is_apex": true,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Astalos",
+		"icon": "monster_icons/Astalos.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Lucent Nargacuga",
+		"icon": "monster_icons/Lucent_Nargacuga.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": false
+	},
+	{
+		"name": "Espinas",
+		"icon": "monster_icons/Espinas.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Great Baggi",
+		"icon": "monster_icons/Great_Baggi.webp",
+		"is_risen": false,
+		"is_apex": false,
+		"anomaly_main_target": true
+	},
+	{
+		"name": "Risen Shagaru Magala",
+		"icon": "monster_icons/Risen_Shagaru_Magala.webp",
+		"is_risen": true,
+		"is_apex": false,
+		"anomaly_main_target": true
+	}
+]
