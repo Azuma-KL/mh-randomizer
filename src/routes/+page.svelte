@@ -69,9 +69,15 @@
 	<div class="flex w-full flex-1 flex-col items-center justify-center gap-4">
 		<div class="flex min-h-12 w-full flex-col items-center justify-center gap-4 sm:flex-row">
 			{#if selectedList === 'custom'}
-				<button class="btn" onclick={() => modal?.showModal()} disabled={reel.isSpinning}>
+				<div class={monArray.length < 5 ? 'animate-bounce' : ''}>
+					<button
+						class="btn rounded-none"
+						onclick={() => modal?.showModal()}
+						disabled={reel.isSpinning}
+					>
 					Select
 				</button>
+				</div>
 				<dialog bind:this={modal} class="modal" onclose={updateDataset}>
 					<div class="modal-box w-11/12 max-w-5xl">
 						<form method="dialog">
