@@ -89,7 +89,7 @@
 								<button class="btn" onclick={updateDataset}>Close</button>
 							</div>
 							<div class="grid grid-cols-3 grid-rows-26 gap-2 md:grid-cols-13 md:grid-rows-6">
-								{#each mon.allMonsters as monster, i (i)}
+								{#each mon.allMonsters.toSorted((a, b) => a.name.localeCompare(b.name)) as monster, i (i)}
 									{const src = $derived(monsterIcon(monster.icon))}
 									<label class="rounded border bg-neutral has-checked:bg-primary">
 										<input
