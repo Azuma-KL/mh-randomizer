@@ -2,6 +2,7 @@
 	import Randomizer from '#lib/components/Randomizer.svelte';
 	import { mon, monsterIcon, type entity } from '#lib/logic/assets.ts';
 	import { createRandomizer } from '#lib/logic/randomizer.svelte.ts';
+	import { browser } from '$app/env';
 	import { ChevronUp, CircleQuestionMark } from '@lucide/svelte';
 
 	const reel = createRandomizer(mon.allMonsters);
@@ -14,7 +15,15 @@
 		reel.currentDataset = currentList;
 	}
 
-	let monArray: string[] = $state([]);
+	let monArray: string[] = $state(
+		browser ? JSON.parse(localStorage.getItem('customMonList') ?? '[]') : []
+	);
+
+	$effect(() => {
+		if (browser) {
+			localStorage.setItem('customMonList', JSON.stringify(monArray));
+		}
+	});
 
 	function addMonster(event: Event) {
 		const inputEl = event.currentTarget as HTMLInputElement;
@@ -81,6 +90,7 @@
 								{/each}
 							</div>
 							<div class="modal-action">
+								<!-- <button class="btn" onclick={saveData}>Save</button> -->
 								<button class="btn" type="reset" onclick={resetCustomArr}>Reset</button>
 								<button class="btn" onclick={updateDataset}>Close</button>
 							</div>
