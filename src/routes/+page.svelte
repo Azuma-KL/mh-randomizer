@@ -84,6 +84,7 @@
 											class="peer sr-only"
 											data-monster={monster.name}
 											onchange={addMonster}
+											checked={monArray.includes(monster.name)}
 										/>
 										<img {src} alt="monster" />
 									</label>
