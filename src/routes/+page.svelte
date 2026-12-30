@@ -90,10 +90,13 @@
 									</label>
 								{/each}
 							</div>
-							<div class="modal-action">
-								<!-- <button class="btn" onclick={saveData}>Save</button> -->
+							<div class="modal-action items-center">
 								<button class="btn" type="reset" onclick={resetCustomArr}>Reset</button>
-								<button class="btn" onclick={updateDataset}>Close</button>
+								{#if monArray !== null && monArray.length < 5}
+									<span>Select 5 or more monsters</span>
+								{:else}
+									<button class="btn" onclick={updateDataset}>Close</button>
+								{/if}
 							</div>
 						</form>
 					</div>
