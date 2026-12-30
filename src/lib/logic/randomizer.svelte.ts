@@ -5,16 +5,18 @@ const CYCLE_SPEED = 5000;
 const REEL_KEY = 'randomizer:isReelHidden';
 
 function minCycles(dataLength: number) {
-	switch (dataLength) {
-		case 5:
-			return 16;
-		case 6:
-			return 13;
-		case 14:
-			return 7;
-		default:
-			return 2;
-	}
+	return Math.ceil(78 / dataLength)
+
+	// switch (dataLength) {
+	// 	case 5:
+	// 		return 16;
+	// 	case 6:
+	// 		return 13;
+	// 	case 14:
+	// 		return 7;
+	// 	default:
+	// 		return 2;
+	// }
 }
 
 function readHiddenState(): boolean {
