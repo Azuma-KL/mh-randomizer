@@ -16,7 +16,7 @@
 	}
 
 	let monArray: string[] = $state(
-		browser ? JSON.parse(localStorage.getItem('customMonList') ?? '[]') as string[] : []
+		browser ? (JSON.parse(localStorage.getItem('customMonList') ?? '[]') as string[]) : []
 	);
 
 	$effect(() => {
