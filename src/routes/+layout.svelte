@@ -8,6 +8,7 @@
 </script>
 
 <svelte:head>
+	<title>MH Randomizer</title>
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
