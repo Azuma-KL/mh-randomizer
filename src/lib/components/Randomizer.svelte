@@ -26,7 +26,7 @@
 	style:--duration="{duration}ms"
 	ontransitionend={snapBack}
 >
-	{#each Array.from({ length: currentData.length < 15 ? 36 : 6 }, () => currentData).flat() as entity, i (i)}
+	{#each Array.from({ length: currentData.length < 57 ? 36 : 6 }, () => currentData).flat() as entity, i (i)}
 		{const src = $derived(entityIcon(entity.icon))}
 		<div class="grid size-64 items-center justify-center border *:col-start-1 *:row-start-1">
 			{#if isHidden}
