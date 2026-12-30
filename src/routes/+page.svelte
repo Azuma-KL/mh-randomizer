@@ -75,8 +75,8 @@
 						onclick={() => modal?.showModal()}
 						disabled={reel.isSpinning}
 					>
-					Select
-				</button>
+						Select
+					</button>
 				</div>
 				<dialog bind:this={modal} class="modal" onclose={updateDataset}>
 					<div class="modal-box w-11/12 max-w-5xl">
@@ -97,12 +97,11 @@
 								{/each}
 							</div>
 							<div class="modal-action items-center">
-								<button class="btn" type="reset" onclick={resetCustomArr}>Reset</button>
 								{#if monArray !== null && monArray.length < 5}
-									<span>Select 5 or more monsters</span>
-								{:else}
-									<button class="btn" onclick={updateDataset}>Close</button>
+									<span class="text-secondary">Select 5 or more monsters</span>
 								{/if}
+								<button class="btn" type="reset" onclick={resetCustomArr}>Reset</button>
+								<button class="btn" onclick={updateDataset}>Close</button>
 							</div>
 						</form>
 					</div>
@@ -136,13 +135,19 @@
 			</div>
 		</div>
 		<div class={reel.isSpinning ? 'animate-pulse' : ''}>
-			<button
-				class="btn w-48 rounded-none bg-primary"
-				onclick={reel.randomizeEntity}
-				disabled={reel.isSpinning}
-			>
-				Randomize
-			</button>
+			{#if monArray !== null && monArray.length < 5 && selectedList === 'custom'}
+				<button class="btn w-48 rounded-none bg-primary" onclick={reel.randomizeEntity} disabled>
+					Randomize
+				</button>
+			{:else}
+				<button
+					class="btn w-48 rounded-none bg-primary"
+					onclick={reel.randomizeEntity}
+					disabled={reel.isSpinning}
+				>
+					Randomize
+				</button>
+			{/if}
 		</div>
 	</div>
 	<div class="flex min-h-0 flex-2 flex-col items-center justify-center gap-2 overflow-hidden">
