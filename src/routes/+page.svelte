@@ -81,7 +81,18 @@
 				<dialog bind:this={modal} class="modal" onclose={updateDataset}>
 					<div class="modal-box w-11/12 max-w-5xl">
 						<form method="dialog">
-							<div class="mb-6 flex items-center justify-end gap-2">
+							<div class="mb-6 flex items-center justify-between gap-2">
+								<div class="mx-6">
+									<span>
+										{monArray.length}
+										{#if monArray.length === 1}
+											monster selected
+										{:else}
+											monsters selected
+										{/if}
+									</span>
+								</div>
+								<div class="flex items-center justify-center gap-2">
 								{#if monArray !== null && monArray.length < 5}
 									<span class="text-secondary">Select 5 or more monsters</span>
 								{/if}
