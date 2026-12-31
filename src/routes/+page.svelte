@@ -93,11 +93,12 @@
 									</span>
 								</div>
 								<div class="flex items-center justify-center gap-2">
-								{#if monArray !== null && monArray.length < 5}
-									<span class="text-secondary">Select 5 or more monsters</span>
-								{/if}
-								<button class="btn" type="reset" onclick={resetCustomArr}>Reset</button>
-								<button class="btn" onclick={updateDataset}>Close</button>
+									{#if monArray !== null && monArray.length < 5}
+										<span class="text-secondary">Select 5 or more monsters</span>
+									{/if}
+									<button class="btn" type="reset" onclick={resetCustomArr}>Reset</button>
+									<button class="btn" onclick={updateDataset}>Close</button>
+								</div>
 							</div>
 							<div class="grid grid-cols-3 grid-rows-26 gap-2 md:grid-cols-13 md:grid-rows-6">
 								{#each mon.allMonsters.toSorted( (a, b) => a.name.localeCompare(b.name) ) as monster, i (i)}
@@ -124,11 +125,11 @@
 				onchange={updateDataset}
 				disabled={reel.isSpinning}
 			>
-				<option value="all" selected>All monsters</option>
-				<option value="afflicted">Afflicted only</option>
-				<option value="risen">Risen only</option>
-				<option value="apex">Apex only</option>
-				<option value="custom">Custom</option>
+				<option value="all" selected>All monsters {mon.allMonsters.length}</option>
+				<option value="afflicted">Afflicted only {mon.afflMonsters.length}</option>
+				<option value="risen">Risen only {mon.risenMonsters.length}</option>
+				<option value="apex">Apex only {mon.apexMonsters.length}</option>
+				<option value="custom">Custom {monArray.length}</option>
 			</select>
 			<div class="flex items-center justify-center gap-1">
 				<label class="label">
